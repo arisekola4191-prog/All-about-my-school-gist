@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All About My School | JUPEB & A-Level Coaching</title>
+  <meta name="description" content="All About My School — a trusted platform for JUPEB and A-Level news, updates, and coaching. Learn, prepare, and gain admission through expert support.">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #f8fafc;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(to right, #003366, #0059b3);
+      color: white;
+      text-align: center;
+      padding: 5em 1.5em;
+    }
+
+    header h1 {
+      font-size: 2.8em;
+      margin-bottom: 0.3em;
+      font-weight: 600;
+    }
+
+    header p {
+      font-size: 1.2em;
+      color: #dce6f7;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    header .btn {
+      margin-top: 1.5em;
+      display: inline-block;
+      background-color: #25D366;
+      color: white;
+      padding: 12px 22px;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: 600;
+      transition: background 0.3s ease;
+    }
+
+    header .btn:hover {
+      background-color: #1ebe5d;
+    }
+
+    nav {
+      background-color: #002b5b;
+      text-align: center;
+      padding: 0.8em 0;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #25D366;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: 3em auto;
+      padding: 2em;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+
+    section h2 {
+      color: #003366;
+      margin-bottom: 1em;
+      text-align: center;
+    }
+
+    section p {
+      text-align: center;
+      font-size: 1.05em;
+    }
+
+    ul {
+      list-style: none;
+      padding-left: 0;
+      max-width: 600px;
+      margin: 1em auto;
+    }
+
+    ul li {
+      background: #f1f5f9;
+      margin: 0.5em 0;
+      padding: 0.8em 1em;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 500;
+    }
+
+    .btn-group {
+      text-align: center;
+      margin-top: 1.5em;
+    }
+
+    .btn-secondary {
+      background: #128C7E;
+      color: white;
+      padding: 10px 18px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.3s ease;
+    }
+
+    .btn-secondary:hover {
+      background: #0e6f63;
+    }
+
+    .profile {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 1em;
+    }
+
+    .profile img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #0059b3;
+    }
+
+    .profile h3 {
+      color: #003366;
+    }
+
+    .ebook {
+      background: linear-gradient(135deg, #0059b3, #003366);
+      color: white;
+      text-align: center;
+      padding: 3em 1.5em;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .ebook h2 {
+      color: #fff;
+      font-size: 2em;
+      margin-bottom: 0.5em;
+    }
+
+    .ebook p {
+      font-size: 1.1em;
+      margin-bottom: 1.5em;
+      color: #e0e7ff;
+    }
+
+    .ebook .countdown {
+      font-size: 1.4em;
+      font-weight: 600;
+      margin-bottom: 1.2em;
+    }
+
+    .ebook .btn {
+      background: #25D366;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.3s ease;
+    }
+
+    .ebook .btn:hover {
+      background: #1ebe5d;
+    }
+
+    /* GALLERY SECTION */
+    .gallery {
+      text-align: center;
+    }
+
+    .gallery h2 {
+      margin-bottom: 1em;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5em;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 380px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+      transition: transform 0.3s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.03);
+    }
+
+    footer {
+      background-color: #002b5b;
+      color: white;
+      text-align: center;
+      padding: 1.5em;
+      margin-top: 3em;
+      font-size: 0.9em;
+    }
+
+    @media (max-width: 700px) {
+      header h1 {
+        font-size: 2em;
+      }
+      header p {
+        font-size: 1em;
+      }
+      section {
+        margin: 1.5em;
+        padding: 1.2em;
+      }
+      .ebook h2 {
+        font-size: 1.6em;
+      }
+      .gallery img {
+        height: 250px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>All About My School</h1>
+    <p>Your trusted platform for JUPEB and A-Level news, updates, and coaching. We help students prepare, excel, and gain admission through expert support.</p>
+    <a href="https://whatsapp.com/channel/0029VbBKJlHBPzjXHe7rUz30" class="btn">Join Our WhatsApp Channel</a>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Programs</a>
+    <a href="#ebook">E-Book</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#coach">Tutor</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About All About My School</h2>
+    <p>
+      <strong>All About My School</strong> is a leading educational platform dedicated to helping students 
+      navigate JUPEB and A-Level programmes. We share trusted information on admission, updates, 
+      and provide direct coaching to ensure students are ready for university-level success.
+    </p>
+  </section>
+
+  <section id="services">
+    <h2>Our Focus</h2>
+    <ul>
+      <li>📚 Daily JUPEB & A-Level News & Updates</li>
+      <li>🎓 Coaching for Science, Art & Commercial Students</li>
+      <li>💡 Admission Tips & University Guidance</li>
+      <li>📝 Access to Study Materials & Past Questions</li>
+    </ul>
+
+    <div class="btn-group">
+      <a href="https://chat.whatsapp.com/LFFt23thbIpDK5sC3J1jlV?mode=wwc" class="btn-secondary">Join Private JUPEB Group</a>
+    </div>
+  </section>
+
+  <section id="ebook" class="ebook">
+    <h2>📘 JUPEB E-Book Launching Soon!</h2>
+    <p>We’re excited to announce our exclusive <strong>JUPEB E-Book</strong> — packed with study guides, 
+    past questions, and expert tips to help you succeed in your exams.  
+    Official launch date: <strong>December 1st, 2025</strong>.</p>
+
+    <div class="countdown">🚀 Coming Soon — Stay Tuned!</div>
+    <a href="https://whatsapp.com/channel/0029VbBKJlHBPzjXHe7rUz30" class="btn">Pre-Register on WhatsApp</a>
+  </section>
+
+  <!-- GALLERY SECTION -->
+  <section id="gallery" class="gallery">
+    <h2>📸 E-Book Advert Gallery</h2>
+    <div class="gallery-grid">
+      <img src="B1C24386-1C49-4BE6-888E-7E8420AE8465.jpeg" alt="JUPEB E-Book Advert">
+    </div>
+  </section>
+
+  <section id="coach" class="profile">
+    <img src="https://via.placeholder.com/120" alt="Tutor Photo">
+    <h3>Mubarak Adewale</h3>
+    <p>JUPEB Coach & A-Level Mentor passionate about helping students achieve academic excellence through simplified lessons, mentorship, and personalized guidance.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Get In Touch</h2>
+    <p>Have questions or need help preparing for JUPEB?  
+      Reach out via our WhatsApp links or follow our updates daily.
+    </p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 All About My School | Designed for A-Level Success</p>
+  </footer>
+
+</body>
+</html>
